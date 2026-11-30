@@ -1,0 +1,12 @@
+SkillKwiz sample candidate report
+=================================
+
+DEMO DATA — this is a sample download, not a verified candidate assessment.
+
+Candidate: K. Pradeep Kishor
+Organization: SkillKwiz demo
+Skills assessed: C#, Java, SQL
+Sample percentile: 85
+Location: Bangalore
+
+This placeholder report is provided to demonstrate the View Report download.
